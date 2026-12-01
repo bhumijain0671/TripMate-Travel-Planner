@@ -20,7 +20,6 @@ function readStorage(key, fallback) {
 }
 
 function App() {
-  const testError = 10;
   const [trips, setTrips] = useState(() => readStorage(STORAGE_KEY, starterTrips));
   const [favourites, setFavourites] = useState(() => readStorage(FAV_KEY, []));
   const [activeTab, setActiveTab] = useState("Overview");
